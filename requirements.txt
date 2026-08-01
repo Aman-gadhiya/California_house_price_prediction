@@ -1,0 +1,12 @@
+# =============================================================================
+# requirements.txt — dependencies for the California Housing Price Predictor
+# =============================================================================
+# Install with:   pip install -r requirements.txt
+# =============================================================================
+
+streamlit>=1.28.0
+pandas>=1.5.0
+numpy>=1.24.0
+joblib>=1.2.0
+plotly>=5.14.0
+scikit-learn>=1.2.0

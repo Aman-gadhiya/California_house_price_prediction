@@ -1,0 +1,23 @@
+{
+  "r2_score": 0.8384269266008108,
+  "rmse": 47005.75484865048,
+  "mae": 31221.777490992943,
+  "n_features": 12,
+  "n_train_rows": 16346,
+  "n_test_rows": 4087,
+  "model_name": "HistGradientBoostingRegressor",
+  "feature_importance": {
+    "latitude": 0.27874998492236824,
+    "median_income": 0.2575836247102992,
+    "longitude": 0.24424769139364652,
+    "population_per_household": 0.0873440901674163,
+    "ocean_proximity": 0.07616527703137398,
+    "housing_median_age": 0.024242790916632197,
+    "rooms_per_household": 0.019069317523324043,
+    "bedrooms_per_room": 0.006945588928074511,
+    "total_bedrooms": 0.002573633786694317,
+    "total_rooms": 0.0014548361579708711,
+    "population": 0.000983065100951977,
+    "households": 0.0006400993612479219
+  }
+}

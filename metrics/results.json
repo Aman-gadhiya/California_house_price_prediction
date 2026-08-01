@@ -1,0 +1,7 @@
+{
+    "best_model": "HistGradient Boosting",
+    "optimized_r2": 0.8391271557353841,
+    "optimized_rmse": 45913.96513910585,
+    "optimized_mae": 30520.025018933346,
+    "timestamp": "2026-08-01T19:27:17.381548"
+}
