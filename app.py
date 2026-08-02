@@ -55,6 +55,27 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+st.markdown("""
+
+<style>
+
+html{
+
+    color-scheme:light;
+
+}
+
+body{
+
+    color:#16263B !important;
+
+}
+
+</style>
+
+""",unsafe_allow_html=True)
+
+
 # =============================================================================
 # CONSTANTS
 # =============================================================================
@@ -129,35 +150,119 @@ st.markdown("""
         }
 
         .metric-card {
-            background: #FFFFFF; padding: 1.3rem 1rem; border-radius: 12px;
+            background:white;; padding: 1.3rem 1rem; border-radius: 12px;
             border: 1px solid #DDE4EC; text-align: center; box-shadow: 0 2px 6px rgba(22,38,59,0.06);
-            color: #16263B; /* FIXED: Explicit text color for metric cards */
+            color:#16263B !important; /* FIXED: Explicit text color for metric cards */
         }
+
+        .metric-card *{
+
+            color:#16263B !important;
+
+        }
+
         .metric-value { font-family: 'IBM Plex Mono', monospace; font-size: 1.6rem; font-weight: 600; color: #16263B; }
         .metric-label { font-size: 0.82rem; color: #64748B; margin-top: 0.3rem; letter-spacing: 0.02em; text-transform: uppercase; }
 
         /* SIDEBAR FIX FOR MOBILE: Force specific dark colors on sidebar elements */
-        section[data-testid="stSidebar"] { background-color: #16263B; }
-        section[data-testid="stSidebar"], section[data-testid="stSidebar"] * { 
-            color: #EEF2F6 !important; 
+        /* Sidebar */
+        section[data-testid="stSidebar"]{
+            background:#16263B !important;
         }
-        section[data-testid="stSidebar"] .stRadio label, 
-        section[data-testid="stSidebar"] .stRadio div {
-            color: #EEF2F6 !important;
+
+        /* All sidebar text */
+        section[data-testid="stSidebar"] *{
+            color:#FFFFFF !important;
         }
-        section[data-testid="stSidebar"] input { color: #16263B !important; } /* Ensure input text inside sidebar is dark */
+
+        /* Radio labels */
+        section[data-testid="stSidebar"] label{
+            color:#FFFFFF !important;
+        }
+
+        /* Markdown */
+        section[data-testid="stSidebar"] p,
+        section[data-testid="stSidebar"] span,
+        section[data-testid="stSidebar"] div{
+            color:#FFFFFF !important;
+        }
+
+        /* Selectbox */
+        section[data-testid="stSidebar"] .stSelectbox input{
+            color:#000000 !important;
+            background:white !important;
+        }
+
+        /* Number Input */
+
+        .stNumberInput input{
+
+            color:#16263B !important;
+
+            background:#FFFFFF !important;
+
+        }
+
+        /* Text Input */
+
+        .stTextInput input{
+
+            color:#16263B !important;
+
+            background:#FFFFFF !important;
+
+        }
+
+        /* Selectbox */
+
+        .stSelectbox div{
+
+            color:#16263B !important;
+
+        }
+
+        /* Text Area */
+
+        textarea{
+
+            color:#16263B !important;
+
+            background:#FFFFFF !important;
+
+        }
+
+        .stSlider label{
+
+            color:#16263B !important;
+
+            font-weight:600;
+
+        }
+
+        /* Number input */
+        section[data-testid="stSidebar"] .stNumberInput input{
+            color:#000000 !important;
+            background:white !important;
+        }
 
         .stButton > button {
-            background: #1D6F8C; color: #FFFFFF; border: none; padding: 0.7rem 1.5rem;
+            background:#1D6F8C !important; color:white !important; border: none; padding: 0.7rem 1.5rem;
             border-radius: 8px; font-weight: 600; font-family: 'Inter', sans-serif;
             transition: background 0.2s ease; width: 100%;
         }
-        .stButton > button:hover { background: #16263B; }
+        .stButton > button:hover { background:#16263B !important; color:white !important; }
 
         .prediction-banner {
             background: #16263B; padding: 2rem; border-radius: 14px; text-align: center;
-            color: #FFFFFF; border-top: 5px solid #C99A3E;
+            color:#FFFFFF !important; border-top: 5px solid #C99A3E;
         }
+
+        .prediction-banner *{
+
+            color:#FFFFFF !important;
+
+        }
+
         .prediction-banner .value { font-family: 'IBM Plex Mono', monospace; font-size: 3rem; font-weight: 600; margin: 0.3rem 0; }
 
         .note-box {
@@ -180,6 +285,98 @@ st.markdown("""
         .stTabs [data-baseweb="tab"] {
             border-radius: 8px 8px 0 0; padding: 8px 20px; font-weight: 600; color: #16263B;
         }
+
+        .stTabs [role="tab"]{
+
+            color:#16263B !important;
+
+            font-weight:600;
+
+        }
+
+        .stTabs [aria-selected="true"]{
+
+            background:#1D6F8C !important;
+
+            color:white !important;
+
+        }
+
+        label{
+
+            color:#16263B !important;
+
+        }
+
+        p{
+
+            color:#16263B !important;
+
+        }
+
+        span{
+
+            color:#16263B !important;
+
+        }
+
+        h1,h2,h3,h4,h5,h6{
+
+            color:#16263B !important;
+
+        }
+
+        @media (max-width:768px){
+
+.app-title{
+
+    font-size:32px;
+
+}
+
+.app-subtitle{
+
+    font-size:16px;
+
+}
+
+.metric-card{
+
+    padding:15px;
+
+}
+
+.metric-value{
+
+    font-size:24px;
+
+}
+
+.metric-label{
+
+    font-size:13px;
+
+}
+
+.section-title{
+
+    font-size:22px;
+
+}
+
+.prediction-banner .value{
+
+    font-size:36px;
+
+}
+
+.stButton button{
+
+    width:100%;
+
+}
+
+}
     </style>
 """, unsafe_allow_html=True)
 
