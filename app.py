@@ -131,12 +131,21 @@ st.markdown("""
         .metric-card {
             background: #FFFFFF; padding: 1.3rem 1rem; border-radius: 12px;
             border: 1px solid #DDE4EC; text-align: center; box-shadow: 0 2px 6px rgba(22,38,59,0.06);
+            color: #16263B; /* FIXED: Explicit text color for metric cards */
         }
         .metric-value { font-family: 'IBM Plex Mono', monospace; font-size: 1.6rem; font-weight: 600; color: #16263B; }
         .metric-label { font-size: 0.82rem; color: #64748B; margin-top: 0.3rem; letter-spacing: 0.02em; text-transform: uppercase; }
 
+        /* SIDEBAR FIX FOR MOBILE: Force specific dark colors on sidebar elements */
         section[data-testid="stSidebar"] { background-color: #16263B; }
-        section[data-testid="stSidebar"] * { color: #EEF2F6 !important; }
+        section[data-testid="stSidebar"], section[data-testid="stSidebar"] * { 
+            color: #EEF2F6 !important; 
+        }
+        section[data-testid="stSidebar"] .stRadio label, 
+        section[data-testid="stSidebar"] .stRadio div {
+            color: #EEF2F6 !important;
+        }
+        section[data-testid="stSidebar"] input { color: #16263B !important; } /* Ensure input text inside sidebar is dark */
 
         .stButton > button {
             background: #1D6F8C; color: #FFFFFF; border: none; padding: 0.7rem 1.5rem;
