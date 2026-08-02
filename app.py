@@ -178,7 +178,7 @@ st.markdown("""
 
         .stTabs [data-baseweb="tab-list"] { gap: 8px; }
         .stTabs [data-baseweb="tab"] {
-            border-radius: 8px 8px 0 0; padding: 8px 20px; font-weight: 600; color: #16263B;
+            border-radius: 8px 8px 0 0; padding: 8px 20px; font-weight: 600; color: #000000;
         }
     </style>
 """, unsafe_allow_html=True)
